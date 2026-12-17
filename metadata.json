@@ -1,0 +1,6 @@
+{
+  "name": "Larry Martin — Author & Literary House",
+  "description": "Official literary website and book showcase for novelist Larry W. Martin, featuring Dead Man Driving, Vicissitudes, The Achilles Seed, and reader reviews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
