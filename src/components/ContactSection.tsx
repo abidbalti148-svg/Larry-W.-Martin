@@ -103,8 +103,6 @@ export function ContactSection({
                   </h3>
                   <p className="text-[13.5px] text-neutral-200 leading-[1.55] tabular-nums">
                     Phone: (123)-456-7890
-                    <br />
-                    Fax: (000)-231-654-987
                   </p>
                 </div>
               </div>
@@ -124,7 +122,7 @@ export function ContactSection({
                   fontSize: 'clamp(40px, 4.2vw, 54px)',
                 }}
               >
-                LARRY MARTIN
+                LARRY W. MARTIN
               </span>
 
               <PaperTiltFrame className="relative z-10 w-[260px] sm:w-[310px] lg:w-[340px] h-[400px] sm:h-[445px]">

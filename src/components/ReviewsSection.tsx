@@ -26,7 +26,7 @@ export function ReviewsSection() {
             </span>
           </div>
           <h2 className="font-serif text-white text-[34px] sm:text-[42px] leading-[1.15] font-normal">
-            Book Reader Reviews
+            Reader Reviews
           </h2>
         </div>
 
