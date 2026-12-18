@@ -24,30 +24,6 @@ export interface ReviewItem {
 
 export const HERO_SPINES = [
   {
-    id: 'spine-black-white',
-    src: '/assets/aistudio/image_24__1__53c03192.png',
-    coverSrc: '/assets/aistudio/image_15__1__40ccb634.png',
-    alt: 'Black and White book spine',
-    coverAlt: 'Black and White 3D front cover',
-    bookId: 'black-and-white',
-  },
-  {
-    id: 'spine-fiends',
-    src: '/assets/aistudio/image_23__1__11f9a7e1.png',
-    coverSrc: '/assets/aistudio/image_16_86bec4c2.png',
-    alt: 'The Fiends of Nightmaria book spine',
-    coverAlt: 'The Fiends of Nightmaria 3D front cover',
-    bookId: 'fiends-of-night-maria',
-  },
-  {
-    id: 'spine-six-crows',
-    src: '/assets/aistudio/image_22__1__04b5e4f0.png',
-    coverSrc: '/assets/aistudio/image__4__2_f5acbd67.png',
-    alt: 'Six of Crows book spine',
-    coverAlt: 'Six of Crows 3D front cover',
-    bookId: 'six-of-crows',
-  },
-  {
     id: 'spine-vicissitudes',
     src: '/assets/aistudio/image_25__1__75ac3a56.png',
     coverSrc: '/assets/aistudio/image_12__3__d3168b8a.png',
@@ -152,52 +128,6 @@ export const PUBLISHED_BOOKS: BookItem[] = [
     pages: 296,
     format: 'Collector Hardcover',
     backBg: 'linear-gradient(145deg, #4A240E 0%, #241106 100%)',
-  },
-  {
-    id: 'black-and-white',
-    title: 'Black and White',
-    subtitle: 'LARRY W. MARTIN',
-    description:
-      'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum',
-    image: '/assets/aistudio/image_15__1__40ccb634.png',
-    price: 21.99,
-    amazonUrl: 'https://www.amazon.com',
-    fullSynopsis:
-      'A stark psychological portrait exploring moral contrast, memory, and the quiet spaces between truth and perception.',
-    pages: 274,
-    format: 'Paperback & Digital',
-    backBg: 'linear-gradient(145deg, #222224 0%, #101012 100%)',
-    comingSoon: true,
-  },
-  {
-    id: 'fiends-of-night-maria',
-    title: 'The Fiends of Nightmaria',
-    description:
-      'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum',
-    image: '/assets/aistudio/image_16_86bec4c2.png',
-    price: 23.5,
-    amazonUrl: 'https://www.amazon.com',
-    fullSynopsis:
-      'Dark gothic atmosphere meets sharp character study in this eerie, unforgettable volume from the literary house archive.',
-    pages: 320,
-    format: 'Hardcover & Digital',
-    backBg: 'linear-gradient(145deg, #0E2B2A 0%, #071616 100%)',
-    comingSoon: true,
-  },
-  {
-    id: 'six-of-crows',
-    title: 'Six of Crows',
-    description:
-      'It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. The point of using Lorem Ipsum',
-    image: '/assets/aistudio/image__4__2_f5acbd67.png',
-    price: 22.99,
-    amazonUrl: 'https://www.amazon.com',
-    fullSynopsis:
-      'A gripping ensemble tale of risk, loyalty, and unexpected consequences set against an atmospheric nocturnal backdrop.',
-    pages: 368,
-    format: 'Hardcover & Digital',
-    backBg: 'linear-gradient(145deg, #1D2A36 0%, #0E151C 100%)',
-    comingSoon: true,
   },
 ];
 

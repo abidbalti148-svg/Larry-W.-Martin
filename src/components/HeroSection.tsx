@@ -41,7 +41,7 @@ export function HeroSection({
             LARRY W. MARTIN
           </h1>
 
-          {/* 6 Book Spines Row Overlapping the Lower Half of Title & Starting Directly From Yellow Strip */}
+          {/* Book Spines Row Overlapping the Lower Half of Title & Starting Directly From Yellow Strip */}
           <div
             className="relative z-30 -mt-7 sm:-mt-14 md:-mt-[78px] lg:-mt-[96px] -mb-[14px] sm:-mb-[20px] md:-mb-[25px] lg:-mb-[30px] flex items-end justify-center lg:pr-28"
             style={{ perspective: '1400px' }}

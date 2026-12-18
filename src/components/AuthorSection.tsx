@@ -1,3 +1,4 @@
+import { Image as ImageIcon } from 'lucide-react';
 import { PaperTiltFrame } from './PaperTiltFrame';
 
 interface AuthorSectionProps {
@@ -11,13 +12,20 @@ export function AuthorSection({ onReadMore }: AuthorSectionProps) {
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-14 items-center">
           {/* Left Column: Author Portrait */}
           <div className="lg:col-span-5 flex justify-center lg:justify-start">
-            <PaperTiltFrame className="w-full max-w-[400px]">
-              <img
-                src="/assets/aistudio/Rectangle_3322__1__ba89fb8d.png"
-                alt="Larry W. Martin reading a book in a bookstore"
-                referrerPolicy="no-referrer"
-                className="w-full h-auto object-cover block"
-              />
+            <PaperTiltFrame className="w-full max-w-[400px] aspect-[551/626]">
+              <div
+                role="img"
+                aria-label="Author photo placeholder"
+                className="w-full h-full bg-[#1B1917] border border-dashed border-white/15 rounded-2xl flex flex-col items-center justify-center gap-3 text-center px-6"
+              >
+                <ImageIcon className="w-10 h-10 text-[#9A7221]/80" strokeWidth={1.5} />
+                <span className="font-serif italic text-[17px] text-neutral-300">
+                  Author Photo
+                </span>
+                <span className="text-[13px] text-neutral-500">
+                  Placeholder
+                </span>
+              </div>
             </PaperTiltFrame>
           </div>
 

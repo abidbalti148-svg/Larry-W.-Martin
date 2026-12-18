@@ -1,5 +1,5 @@
 import { FormEvent, useState } from 'react';
-import { Mail, MapPin, Phone, Check } from 'lucide-react';
+import { Check } from 'lucide-react';
 import { PaperTiltFrame } from './PaperTiltFrame';
 
 interface ContactSectionProps {
@@ -42,75 +42,10 @@ export function ContactSection({
 
   return (
     <section id="contact" className="bg-white dark:bg-[#121212] py-20 sm:py-24 transition-colors duration-200">
-      <div className="max-w-[1180px] mx-auto px-5 sm:px-8">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-6 items-center">
-          {/* Left Column: Get In Touch Info (Cols 1-3) */}
-          <div className="lg:col-span-3">
-            <h2 className="font-serif text-[#1E1E1E] dark:text-white text-[32px] sm:text-[36px] leading-tight font-normal mb-7">
-              Get in Touch
-            </h2>
-
-            <div className="space-y-6">
-              <div className="flex items-start gap-3.5">
-                <div className="w-9 h-9 rounded-full border border-[#9A7221]/60 text-[#C5983A] flex items-center justify-center shrink-0 mt-0.5">
-                  <MapPin className="w-4 h-4" strokeWidth={1.75} />
-                </div>
-                <div>
-                  <h3 className="font-serif text-[15px] font-normal text-white mb-0.5">
-                    Office location
-                  </h3>
-                  <p className="text-[13.5px] text-neutral-200 leading-[1.55]">
-                    Abc Place
-                    <br />
-                    123 Street 63021 United States
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3.5">
-                <div className="w-9 h-9 rounded-full border border-[#9A7221]/60 text-[#C5983A] flex items-center justify-center shrink-0 mt-0.5">
-                  <Mail className="w-4 h-4" strokeWidth={1.75} />
-                </div>
-                <div>
-                  <h3 className="font-serif text-[15px] font-normal text-white mb-0.5">
-                    Sent a message
-                  </h3>
-                  <p className="text-[13.5px] text-neutral-200 leading-[1.55]">
-                    <a
-                      href="mailto:Info@yourdomain.com"
-                      className="hover:text-[#C5983A] transition-colors"
-                    >
-                      Info@yourdomain.com
-                    </a>
-                    <br />
-                    <a
-                      href="mailto:info@Example.com"
-                      className="hover:text-[#C5983A] transition-colors"
-                    >
-                      info@Example.com
-                    </a>
-                  </p>
-                </div>
-              </div>
-
-              <div className="flex items-start gap-3.5">
-                <div className="w-9 h-9 rounded-full border border-[#9A7221]/60 text-[#C5983A] flex items-center justify-center shrink-0 mt-0.5">
-                  <Phone className="w-4 h-4" strokeWidth={1.75} />
-                </div>
-                <div>
-                  <h3 className="font-serif text-[15px] font-normal text-white mb-0.5">
-                    Call us directly
-                  </h3>
-                  <p className="text-[13.5px] text-neutral-200 leading-[1.55] tabular-nums">
-                    Phone: (123)-456-7890
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          {/* Center Column: Full-height Vertical LARRY MARTIN + Library Portrait (Cols 4-8) */}
-          <div className="lg:col-span-5 flex items-center justify-center">
+      <div className="max-w-[1000px] mx-auto px-5 sm:px-8">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          {/* Center Column: Full-height Vertical LARRY W. MARTIN + Library Portrait */}
+          <div className="lg:col-span-6 flex items-center justify-center">
             <div className="relative flex items-stretch">
               {/* Vertical Rotated Editorial Text matching full photo height */}
               <span
@@ -135,8 +70,8 @@ export function ContactSection({
             </div>
           </div>
 
-          {/* Right Column: Let's talk with us Form (Cols 9-12) */}
-          <div className="lg:col-span-4 lg:pl-4">
+          {/* Right Column: Let's talk Form */}
+          <div className="lg:col-span-6 w-full max-w-[440px] mx-auto lg:mx-0">
             <h2 className="font-serif text-[#1E1E1E] dark:text-white text-[32px] sm:text-[36px] leading-tight font-normal mb-6">
               Let&rsquo;s talk.
             </h2>
