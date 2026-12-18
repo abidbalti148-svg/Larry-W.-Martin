@@ -112,14 +112,13 @@ export function ContactSection({
           {/* Center Column: Full-height Vertical LARRY MARTIN + Library Portrait (Cols 4-8) */}
           <div className="lg:col-span-5 flex items-center justify-center">
             <div className="relative flex items-stretch">
-              {/* Vertical Rotated Editorial Text spanning full photo height */}
+              {/* Vertical Rotated Editorial Text matching full photo height */}
               <span
                 aria-hidden="true"
-                className="font-serif uppercase text-[#E6E3DF] dark:text-white/15 tracking-[0.06em] select-none leading-none flex items-center justify-center mr-[-8px] z-0"
+                className="font-serif uppercase text-[#E6E3DF] dark:text-white/15 tracking-[0.04em] select-none leading-none text-[38px] sm:text-[43px] h-[400px] sm:h-[445px] flex items-center justify-center whitespace-nowrap mr-[-6px] z-0"
                 style={{
                   writingMode: 'vertical-rl',
                   transform: 'rotate(180deg)',
-                  fontSize: 'clamp(40px, 4.2vw, 54px)',
                 }}
               >
                 LARRY W. MARTIN
