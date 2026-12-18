@@ -127,13 +127,23 @@ function BookCard({
 
         {/* Action Overlay Buttons (appear cleanly on card hover) */}
         <div className="z-30 absolute bottom-1 left-0 right-0 flex items-center justify-center gap-2.5 opacity-0 translate-y-1.5 group-hover:opacity-100 group-hover:translate-y-0 focus-within:opacity-100 focus-within:translate-y-0 transition-all duration-200 pointer-events-none group-hover:pointer-events-auto">
-          <button
-            type="button"
-            onClick={() => onBuyNow(book)}
-            className="bg-[#9A7221] hover:bg-[#856119] text-white text-[13px] font-medium px-5 py-2 rounded-[4px] shadow-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
-          >
-            Buy Now
-          </button>
+          {book.comingSoon ? (
+            <button
+              type="button"
+              onClick={() => onInspectBook(book)}
+              className="bg-[#9A7221] hover:bg-[#856119] text-white text-[13px] font-medium px-5 py-2 rounded-[4px] shadow-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              Coming Soon
+            </button>
+          ) : (
+            <button
+              type="button"
+              onClick={() => onBuyNow(book)}
+              className="bg-[#9A7221] hover:bg-[#856119] text-white text-[13px] font-medium px-5 py-2 rounded-[4px] shadow-lg transition-colors whitespace-nowrap shrink-0 cursor-pointer"
+            >
+              Buy Now
+            </button>
+          )}
           <a
             href={book.amazonUrl}
             target="_blank"

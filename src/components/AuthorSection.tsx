@@ -42,7 +42,7 @@ export function AuthorSection({ onReadMore }: AuthorSectionProps) {
               </span>
               arry W. Martin is a novelist who writes character-driven stories
               rooted in atmosphere, memory, and human consequence. He is the
-              author of Vicissitudes: The Unexpected Life, and his next novel,
+              author of Vicissitudes: An Unexpected Life, and his next novel,
               Dead Man Driving, is coming soon, with more books in development.
             </p>
 
@@ -62,13 +62,6 @@ export function AuthorSection({ onReadMore }: AuthorSectionProps) {
               >
                 Read More About Larry
               </button>
-
-              <span
-                className="text-[#1D4ED8] dark:text-[#60A5FA] text-[30px] sm:text-[34px] leading-none select-none -rotate-2"
-                style={{ fontFamily: 'var(--font-signature)' }}
-              >
-                Larry Martin
-              </span>
             </div>
           </div>
         </div>

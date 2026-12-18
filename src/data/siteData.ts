@@ -10,6 +10,7 @@ export interface BookItem {
   pages: number;
   format: string;
   backBg: string;
+  comingSoon?: boolean;
 }
 
 export interface ReviewItem {
@@ -112,7 +113,7 @@ export const PUBLISHED_BOOKS: BookItem[] = [
     title: 'Vicissitudes:',
     subtitle: 'An Unexpected Life',
     description:
-      'Mostly funny stories from an unexpected life, proof that just when you think you have heard it all, you haven’t.',
+      'Vicissitude: a favorable or unfavorable event or situation that occurs by chance. Originally, I thought about calling this book vignettes; it seemed a little too vague.',
     image: '/assets/aistudio/image_12__3__d3168b8a.png',
     price: 24.99,
     amazonUrl: 'https://www.amazon.com',
@@ -142,12 +143,12 @@ export const PUBLISHED_BOOKS: BookItem[] = [
     title: 'The Achilles Seed',
     subtitle: 'LARRY W. MARTIN',
     description:
-      'An upcoming novel by Larry W. Martin exploring legacy, consequence, and unexpected turns of fate. Full details coming soon.',
+      'The winds of March race frantically between the buildings, streets, and alleys forcing arctic air into every crevice of the darkening city.',
     image: '/assets/aistudio/image__4__1_c89485b8.png',
     price: 24.99,
     amazonUrl: 'https://www.amazon.com',
     fullSynopsis:
-      'The Achilles Seed by Larry W. Martin — leather-bound collector volume exploring legacy, consequence, and unexpected turns of fate.',
+      'The winds of March race frantically between the buildings, streets, and alleys forcing arctic air into every crevice of the darkening city. The Achilles Seed by Larry W. Martin explores legacy, consequence, and unexpected turns of fate.',
     pages: 296,
     format: 'Collector Hardcover',
     backBg: 'linear-gradient(145deg, #4A240E 0%, #241106 100%)',
@@ -166,6 +167,7 @@ export const PUBLISHED_BOOKS: BookItem[] = [
     pages: 274,
     format: 'Paperback & Digital',
     backBg: 'linear-gradient(145deg, #222224 0%, #101012 100%)',
+    comingSoon: true,
   },
   {
     id: 'fiends-of-night-maria',
@@ -180,6 +182,7 @@ export const PUBLISHED_BOOKS: BookItem[] = [
     pages: 320,
     format: 'Hardcover & Digital',
     backBg: 'linear-gradient(145deg, #0E2B2A 0%, #071616 100%)',
+    comingSoon: true,
   },
   {
     id: 'six-of-crows',
@@ -194,6 +197,7 @@ export const PUBLISHED_BOOKS: BookItem[] = [
     pages: 368,
     format: 'Hardcover & Digital',
     backBg: 'linear-gradient(145deg, #1D2A36 0%, #0E151C 100%)',
+    comingSoon: true,
   },
 ];
 

@@ -47,7 +47,7 @@ export function ContactSection({
           {/* Left Column: Get In Touch Info (Cols 1-3) */}
           <div className="lg:col-span-3">
             <h2 className="font-serif text-[#1E1E1E] dark:text-white text-[32px] sm:text-[36px] leading-tight font-normal mb-7">
-              Get In Touch
+              Get in Touch
             </h2>
 
             <div className="space-y-6">
@@ -199,8 +199,8 @@ export function ContactSection({
                   rows={3}
                   value={message}
                   onChange={(e) => setMessage(e.target.value)}
-                  placeholder="Send message"
-                  aria-label="Send message"
+                  placeholder="Your message"
+                  aria-label="Your message"
                   className="w-full border-b border-white/25 pt-2.5 pb-4 text-[14.5px] text-white placeholder:text-neutral-300 focus:border-[#9A7221] outline-none bg-transparent transition-colors resize-none"
                 />
               </div>
@@ -233,6 +233,7 @@ export function ContactSection({
                   >
                     Privacy Policy
                   </button>
+                  .
                 </label>
               </div>
 

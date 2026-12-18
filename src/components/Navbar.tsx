@@ -42,7 +42,7 @@ export function Navbar({
           }}
           className="font-serif text-lg sm:text-xl tracking-wide text-white font-medium whitespace-nowrap shrink-0 uppercase"
         >
-          LARRY MARTIN
+          LARRY W. MARTIN
         </a>
 
         {/* Zone 2: Primary Nav Links */}
